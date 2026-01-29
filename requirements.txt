@@ -1,0 +1,8 @@
+openai
+google-generativeai
+requests
+moviepy
+python-dotenv
+Pillow
+gTTS
+edge-tts
